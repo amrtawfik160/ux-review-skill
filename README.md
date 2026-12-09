@@ -1,3 +1,6 @@
+<!-- moved-to-skills -->
+> **This repository has moved.** The skill now lives in [`amrtawfik160/skills`](https://github.com/amrtawfik160/skills/tree/main/skills/ux-review). This repository is archived and no longer updated. Install with `npx skills add amrtawfik160/skills --skill ux-review`.
+
 # UX review skill
 
 An agent skill for reviewing and improving the UX of a screen or flow on a running product. The agent walks the real app as the person who will use it, forces every state (empty, loading, error, partial, long text, worst-case data), checks what the user expects next, and reports only what it saw, with evidence.
